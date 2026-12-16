@@ -159,5 +159,5 @@
 - 💬 **Ask me about**: ERP architecture, inventory systems, fintech gateways, and full-stack web applications.
 
 <div align="center">
-  <p><i>Crafted with precision for mission-critical software engineering.</i></p>
+  <p><i>Crafted with precision for mission-critical software engineering...</i></p>
 </div>
