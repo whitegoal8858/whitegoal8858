@@ -150,7 +150,7 @@
 
 ---
 
-### 🤝 Let's Connect & Build!
+### 🤝 Let's Connect & Build
 
 - 🌐 **Portfolio**: [sajalsrivastava.me](https://sajalsrivastava.me)
 - ✉️ **Email**: [Sajalsrivastava16@gmail.com](mailto:Sajalsrivastava16@gmail.com)
