@@ -71,6 +71,16 @@
 
 <!-- AUTOMATED-PROJECTS-LIST:START -->
 
+#### 🚀 [CarVision-Connect.-Control.-Automate.-](https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-)
+> An intelligent automotive automation framework integrating vehicle diagnostics, real-time telemetry, smart controls, and AI-driven assistance.
+- **Tech / Meta**: `Full-Stack`
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-](https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-)
+
+#### 🚀 [Com-Vision](https://github.com/whitegoal8858/Com-Vision)
+> An open-source computer-use AI agent powered by screen intelligence, contextual reasoning, and autonomous task execution.
+- **Tech / Meta**: `Full-Stack`
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/Com-Vision](https://github.com/whitegoal8858/Com-Vision)
+
 #### 🚀 [Decision-Support-System-](https://github.com/whitegoal8858/Decision-Support-System-)
 > Modern software application & engineering codebase.
 - **Tech / Meta**: `TypeScript` • ⭐ 1
@@ -100,16 +110,6 @@
 > Modern software application & engineering codebase.
 - **Tech / Meta**: `Python` • ⭐ 4
 - 🔗 **View Repository**: [https://github.com/whitegoal8858/Emotions-Analysis](https://github.com/whitegoal8858/Emotions-Analysis)
-
-#### 🚀 [Management-System](https://github.com/whitegoal8858/Management-System)
-> Modern software application & engineering codebase.
-- **Tech / Meta**: `PHP` • ⭐ 4
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/Management-System](https://github.com/whitegoal8858/Management-System)
-
-#### 🚀 [Currency-Webpages](https://github.com/whitegoal8858/Currency-Webpages)
-> I created a user-friendly front page for a currency exchange website with live rates, a converter, and intuitive navigation. The responsive design ensures seamless functionality across devices, balancing aesthetics and usability. This project showcases my skills in crafting efficient and visually appealing web pages tailored to specific needs.
-- **Tech / Meta**: `Full-Stack` • ⭐ 3
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/Currency-Webpages](https://github.com/whitegoal8858/Currency-Webpages)
 
 <!-- AUTOMATED-PROJECTS-LIST:END -->
 
