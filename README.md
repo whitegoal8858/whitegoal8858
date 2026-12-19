@@ -71,15 +71,15 @@
 
 <!-- AUTOMATED-PROJECTS-LIST:START -->
 
-#### 🚀 [CarVision-Connect.-Control.-Automate.-](https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-)
-> An intelligent automotive automation framework integrating vehicle diagnostics, real-time telemetry, smart controls, and AI-driven assistance.
-- **Tech / Meta**: `Full-Stack`
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-](https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-)
-
 #### 🚀 [Com-Vision](https://github.com/whitegoal8858/Com-Vision)
 > An open-source computer-use AI agent powered by screen intelligence, contextual reasoning, and autonomous task execution.
-- **Tech / Meta**: `Full-Stack`
+- **Tech / Meta**: `Full-Stack` • ⭐ 1
 - 🔗 **View Repository**: [https://github.com/whitegoal8858/Com-Vision](https://github.com/whitegoal8858/Com-Vision)
+
+#### 🚀 [CarVision-Connect.-Control.-Automate.-](https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-)
+> An intelligent automotive automation framework integrating vehicle diagnostics, real-time telemetry, smart controls, and AI-driven assistance.
+- **Tech / Meta**: `Python` • ⭐ 1
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-](https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-)
 
 #### 🚀 [Decision-Support-System-](https://github.com/whitegoal8858/Decision-Support-System-)
 > Modern software application & engineering codebase.
