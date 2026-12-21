@@ -71,6 +71,11 @@
 
 <!-- AUTOMATED-PROJECTS-LIST:START -->
 
+#### 🚀 [Com-Vision](https://github.com/whitegoal8858/Com-Vision)
+> An open-source computer-use AI agent powered by screen intelligence, contextual reasoning, and autonomous task execution.
+- **Tech / Meta**: `Full-Stack`
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/Com-Vision](https://github.com/whitegoal8858/Com-Vision)
+
 #### 🚀 [CarVision-Connect.-Control.-Automate.-](https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-)
 > An intelligent automotive automation framework integrating vehicle diagnostics, real-time telemetry, smart controls, and AI-driven assistance.
 - **Tech / Meta**: `Python` • ⭐ 1
@@ -105,11 +110,6 @@
 > Modern software application & engineering codebase.
 - **Tech / Meta**: `Python` • ⭐ 4
 - 🔗 **View Repository**: [https://github.com/whitegoal8858/Emotions-Analysis](https://github.com/whitegoal8858/Emotions-Analysis)
-
-#### 🚀 [Management-System](https://github.com/whitegoal8858/Management-System)
-> Modern software application & engineering codebase.
-- **Tech / Meta**: `PHP` • ⭐ 4
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/Management-System](https://github.com/whitegoal8858/Management-System)
 
 <!-- AUTOMATED-PROJECTS-LIST:END -->
 
