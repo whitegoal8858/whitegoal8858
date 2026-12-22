@@ -73,7 +73,7 @@
 
 #### 🚀 [Com-Vision](https://github.com/whitegoal8858/Com-Vision)
 > An open-source computer-use AI agent powered by screen intelligence, contextual reasoning, and autonomous task execution.
-- **Tech / Meta**: `Full-Stack`
+- **Tech / Meta**: `Python` • ⭐ 1
 - 🔗 **View Repository**: [https://github.com/whitegoal8858/Com-Vision](https://github.com/whitegoal8858/Com-Vision)
 
 #### 🚀 [CarVision-Connect.-Control.-Automate.-](https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-)
