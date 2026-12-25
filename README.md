@@ -156,7 +156,7 @@
 - ✉️ **Email**: [Sajalsrivastava16@gmail.com](mailto:Sajalsrivastava16@gmail.com)
 - 💼 **LinkedIn**: [Sajal Srivastava](https://linkedin.com/in/sajalsrivastava)
 - 🐙 **GitHub**: [@whitegoal8858](https://github.com/whitegoal8858)
-- 💬 **Ask me about**: ERP architecture, inventory systems, fintech gateways, and full-stack web applications.
+- 💬 **Ask me about**: ERP architecture, inventory systems, fintech gateways, and full-stack web applications..
 
 <div align="center">
   <p><i>Crafted with precision for mission-critical software engineering...</i></p>
