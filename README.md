@@ -71,45 +71,45 @@
 
 <!-- AUTOMATED-PROJECTS-LIST:START -->
 
-#### 🚀 [Com-Vision](https://github.com/whitegoal8858/Com-Vision)
-> An open-source computer-use AI agent powered by screen intelligence, contextual reasoning, and autonomous task execution.
-- **Tech / Meta**: `Python` • ⭐ 1
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/Com-Vision](https://github.com/whitegoal8858/Com-Vision)
-
-#### 🚀 [CarVision-Connect.-Control.-Automate.-](https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-)
-> An intelligent automotive automation framework integrating vehicle diagnostics, real-time telemetry, smart controls, and AI-driven assistance.
-- **Tech / Meta**: `Python` • ⭐ 1
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-](https://github.com/whitegoal8858/CarVision-Connect.-Control.-Automate.-)
-
-#### 🚀 [Decision-Support-System-](https://github.com/whitegoal8858/Decision-Support-System-)
+#### 🚀 [Technex-sajal-](https://github.com/whitegoal8858/Technex-sajal-)
 > Modern software application & engineering codebase.
-- **Tech / Meta**: `TypeScript` • ⭐ 1
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/Decision-Support-System-](https://github.com/whitegoal8858/Decision-Support-System-)
+- **Tech / Meta**: `HTML` • ⭐ 4
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/Technex-sajal-](https://github.com/whitegoal8858/Technex-sajal-)
+
+#### 🚀 [Currency-Webpages](https://github.com/whitegoal8858/Currency-Webpages)
+> I created a user-friendly front page for a currency exchange website with live rates, a converter, and intuitive navigation. The responsive design ensures seamless functionality across devices, balancing aesthetics and usability. This project showcases my skills in crafting efficient and visually appealing web pages tailored to specific needs.
+- **Tech / Meta**: `Full-Stack` • ⭐ 4
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/Currency-Webpages](https://github.com/whitegoal8858/Currency-Webpages)
 
 #### 🚀 [Technex-Project-Sajal-](https://github.com/whitegoal8858/Technex-Project-Sajal-)
 > Modern software application & engineering codebase.
-- **Tech / Meta**: `Full-Stack` • ⭐ 4
+- **Tech / Meta**: `Full-Stack` • ⭐ 5
 - 🔗 **View Repository**: [https://github.com/whitegoal8858/Technex-Project-Sajal-](https://github.com/whitegoal8858/Technex-Project-Sajal-)
 
-#### 🚀 [E-Commerce-Webiste](https://github.com/whitegoal8858/E-Commerce-Webiste)
+#### 🚀 [protfolio-sajal](https://github.com/whitegoal8858/protfolio-sajal)
+> Modern software application & engineering codebase.
+- **Tech / Meta**: `CSS` • ⭐ 4
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/protfolio-sajal](https://github.com/whitegoal8858/protfolio-sajal)
+
+#### 🚀 [Decentrailsed-Network](https://github.com/whitegoal8858/Decentrailsed-Network)
+> Modern software application & engineering codebase.
+- **Tech / Meta**: `HTML` • ⭐ 4
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/Decentrailsed-Network](https://github.com/whitegoal8858/Decentrailsed-Network)
+
+#### 🚀 [Payment-Gateway](https://github.com/whitegoal8858/Payment-Gateway)
+> Modern software application & engineering codebase.
+- **Tech / Meta**: `HTML` • ⭐ 4
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/Payment-Gateway](https://github.com/whitegoal8858/Payment-Gateway)
+
+#### 🚀 [Technex-Comment-Scrab](https://github.com/whitegoal8858/Technex-Comment-Scrab)
 > Modern software application & engineering codebase.
 - **Tech / Meta**: `Full-Stack` • ⭐ 4
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/E-Commerce-Webiste](https://github.com/whitegoal8858/E-Commerce-Webiste)
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/Technex-Comment-Scrab](https://github.com/whitegoal8858/Technex-Comment-Scrab)
 
-#### 🚀 [IRCTC-](https://github.com/whitegoal8858/IRCTC-)
+#### 🚀 [Technxex-Comments-Scrab](https://github.com/whitegoal8858/Technxex-Comments-Scrab)
 > Modern software application & engineering codebase.
-- **Tech / Meta**: `JavaScript`
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/IRCTC-](https://github.com/whitegoal8858/IRCTC-)
-
-#### 🚀 [Collage-Expenses-Predictor-and-advisory](https://github.com/whitegoal8858/Collage-Expenses-Predictor-and-advisory)
-> Modern software application & engineering codebase.
-- **Tech / Meta**: `Python` • ⭐ 4
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/Collage-Expenses-Predictor-and-advisory](https://github.com/whitegoal8858/Collage-Expenses-Predictor-and-advisory)
-
-#### 🚀 [Emotions-Analysis](https://github.com/whitegoal8858/Emotions-Analysis)
-> Modern software application & engineering codebase.
-- **Tech / Meta**: `Python` • ⭐ 4
-- 🔗 **View Repository**: [https://github.com/whitegoal8858/Emotions-Analysis](https://github.com/whitegoal8858/Emotions-Analysis)
+- **Tech / Meta**: `HTML` • ⭐ 4
+- 🔗 **View Repository**: [https://github.com/whitegoal8858/Technxex-Comments-Scrab](https://github.com/whitegoal8858/Technxex-Comments-Scrab)
 
 <!-- AUTOMATED-PROJECTS-LIST:END -->
 
